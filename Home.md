@@ -2,9 +2,13 @@ Welcome to the JSoC wiki!
 
 
 [pjessesco](https://github.com/pjessesco)
+
 [Taewan-P](https://github.com/Taewan-P)
+
 [thy2134](https://github.com/thy2134)
+
 [jil8885](https://github.com/jil8885)
+
 [Hann](https://github.com/Hann)
 
 
