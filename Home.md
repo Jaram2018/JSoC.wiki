@@ -11,6 +11,8 @@ Welcome to the JSoC wiki!
 
 [Hann](https://github.com/Hann)
 
+[hy-kiera](https://github.com/hy-kiera)
+
 
 
 ### 회의록
