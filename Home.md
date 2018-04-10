@@ -1,5 +1,6 @@
 Welcome to the JSoC wiki!
 
+스터디원
 
 [pjessesco](https://github.com/pjessesco)
 
