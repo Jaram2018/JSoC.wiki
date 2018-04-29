@@ -5,7 +5,7 @@
 | [pjessesco](https://github.com/pjessesco)| [appleseed](https://github.com/appleseedhq/appleseed)  |
 | [Taewan-P](https://github.com/Taewan-P) | [youtube-dl](https://github.com/rg3/youtube-dl) |
 | [thy2134](https://github.com/thy2134) |  [twitch-js](https://github.com/twitch-apis/twitch-js)  |
-| [jil8885](https://github.com/jil8885) | | 
+| [jil8885](https://github.com/jil8885) | [mps-youtube](https://github.com/mps-youtube/mps-youtube) |
 | [Hann](https://github.com/Hann) | [XpressEngine](https://github.com/xpressengine/xpressengine) |
 | [hy-kiera](https://github.com/hy-kiera) | |
 
