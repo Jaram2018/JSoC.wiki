@@ -7,7 +7,7 @@
 | [thy2134](https://github.com/thy2134) |  [twitch-js](https://github.com/twitch-apis/twitch-js)  |
 | [jil8885](https://github.com/jil8885) | [mps-youtube](https://github.com/mps-youtube/mps-youtube) |
 | [Hann](https://github.com/Hann) | [XpressEngine](https://github.com/xpressengine/xpressengine) |
-| [hy-kiera](https://github.com/hy-kiera) | [gobot](https://github.com/hybridgroup/gobot) |
+| [hy-kiera](https://github.com/hy-kiera) | [asciinema](https://github.com/asciinema/asciinema) |
 
 
 
