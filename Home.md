@@ -19,3 +19,7 @@
 
 [2018년 5월 14일](https://github.com/Jaram2018/JSoC/wiki/20180514)
 
+[2018년 5월 21일](https://github.com/Jaram2018/JSoC/wiki/20180521)
+
+[2018년 5월 28일](https://github.com/Jaram2018/JSoC/wiki/20180528)
+
